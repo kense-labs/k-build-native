@@ -1,0 +1,8 @@
+{
+  "scope": "原生目标构建描述规划器，校验源码数量、优化级别（0..3）及 debug 与 strip 冲突约束，输出编译步骤数。",
+  "domain": "源码数、优化级别 -1..4、debug 与 strip 开关共 48 组构建规划验证。",
+  "mutant": [
+    "    if debug_info && strip_symbols {",
+    "    if false && debug_info && strip_symbols {"
+  ]
+}
