@@ -1,6 +1,6 @@
 # k-build-native
 
-K0889 · 原生构建描述 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0889 · 原生构建描述 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 原生目标构建描述规划器，校验源码数量、优化级别（0..3）及 debug 与 strip 冲突约束，输出编译步骤数。
 
@@ -11,7 +11,7 @@ K0889 · 原生构建描述 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_native;`：
 
 ```sh
-k add kense-labs/k-build-native --version "^0.1.0"
+k add kense-labs/k-build-native --version "^0.1.1"
 k lock
 k audit
 ```
