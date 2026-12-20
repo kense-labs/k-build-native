@@ -1,4 +1,4 @@
-namespace core;
+namespace build_native_core;
 
 import std;
 

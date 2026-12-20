@@ -1,7 +1,7 @@
 namespace build_native;
 
 import std;
-import .internal.core;
+import .internal.build_native_core;
 
 struct NativePlan {
     ok:         bool = false,
@@ -27,7 +27,7 @@ fn plan_native(sources: i64, opt_level: i64, debug_info: bool, strip_symbols: bo
     return NativePlan {
         ok:         true,
         rc:         0,
-        step_count: core::calc_steps(sources, link_static),
+        step_count: build_native_core::calc_steps(sources, link_static),
         opt_level:  opt_level,
     };
 }
