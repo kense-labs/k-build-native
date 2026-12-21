@@ -10,14 +10,14 @@ struct NativePlan {
     opt_level:  i64  = 0,
 }
 
-fn native_diagnostic(rc: i64) -> const u8[:] {
+inline fn native_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_sources_or_opt_level"; }
     if rc == 2 { return "conflicting_debug_and_strip"; }
     return "unknown_error";
 }
 
-fn plan_native(sources: i64, opt_level: i64, debug_info: bool, strip_symbols: bool, link_static: bool) -> NativePlan {
+inline fn plan_native(sources: i64, opt_level: i64, debug_info: bool, strip_symbols: bool, link_static: bool) -> NativePlan {
     if sources <= 0 || opt_level < 0 || opt_level > 3 {
         return NativePlan { ok: false, rc: 1, .. };
     }
